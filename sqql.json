@@ -1,0 +1,92 @@
+[
+  {
+    "order_id": 2,
+    "customer_id": 1,
+    "employee_id": 10,
+    "order_date": "2026-11-10",
+    "status": "pending",
+    "shipping_city": "Ranchi",
+    "notes": "First order, COD"
+  },
+  {
+    "order_id": 3,
+    "customer_id": 3,
+    "employee_id": 1,
+    "order_date": "2026-11-11",
+    "status": "processing",
+    "shipping_city": "Jamshedpur",
+    "notes": "Express delivery requested"
+  },
+  {
+    "order_id": 4,
+    "customer_id": 5,
+    "employee_id": 4,
+    "order_date": "2026-11-12",
+    "status": "completed",
+    "shipping_city": "Dhanbad",
+    "notes": "Delivered on time"
+  },
+  {
+    "order_id": 5,
+    "customer_id": 2,
+    "employee_id": 6,
+    "order_date": "2026-11-13",
+    "status": "pending",
+    "shipping_city": "Bokaro",
+    "notes": null
+  },
+  {
+    "order_id": 6,
+    "customer_id": 11,
+    "employee_id": 3,
+    "order_date": "2026-11-15",
+    "status": "processing",
+    "shipping_city": "Ranchi",
+    "notes": "Gift wrap needed"
+  },
+  {
+    "order_id": 7,
+    "customer_id": 7,
+    "employee_id": 5,
+    "order_date": "2026-11-14",
+    "status": "completed",
+    "shipping_city": "Patna",
+    "notes": "Repeat customer"
+  },
+  {
+    "order_id": 8,
+    "customer_id": 4,
+    "employee_id": 2,
+    "order_date": "2026-11-14",
+    "status": "cancelled",
+    "shipping_city": "Kolkata",
+    "notes": "Customer cancelled"
+  },
+  {
+    "order_id": 9,
+    "customer_id": 9,
+    "employee_id": 1,
+    "order_date": "2026-11-15",
+    "status": "pending",
+    "shipping_city": "Ranchi",
+    "notes": "Urgent order"
+  },
+  {
+    "order_id": 10,
+    "customer_id": 10,
+    "employee_id": 6,
+    "order_date": "2026-11-15",
+    "status": "completed",
+    "shipping_city": "Hazaribagh",
+    "notes": "Payment verified"
+  },
+  {
+    "order_id": 11,
+    "customer_id": 6,
+    "employee_id": null,
+    "order_date": "2026-11-15",
+    "status": "refunded",
+    "shipping_city": "Deoghar",
+    "notes": "Damaged item refunded"
+  }
+]
